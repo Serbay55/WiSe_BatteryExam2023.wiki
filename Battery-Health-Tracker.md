@@ -11,7 +11,7 @@ Batteries and work through its actual health state with Battery discharge cycles
 
 ## **Structure of Project**
 
-The entire Structure of our Project is being split in two:
+The entire Structure of our Project is being split in two: \n
 **The Backend:** is a section which is being taken care of by Mehmet Serbay Yavuz (The Author of this Repository)
 **The Frontend:** is a section which is being taken care of by Lev Likhanov
 
