@@ -15,7 +15,7 @@ The entire Structure of our Project is being split in two: \n
 **The Backend:** is a section which is being taken care of by Mehmet Serbay Yavuz (The Author of this Repository)
 **The Frontend:** is a section which is being taken care of by Lev Likhanov
 
-We both are Students of a Highschool which offers Bachelor of Science Degrees in Computer Applied Sciences.
+We both are Students of a Highschool which offers Bachelor of Science degrees in Computer Applied Sciences.
 To accomplish this project we came together and built a group of two and therefore split our tasks into two sections.
 
 The Strengh and Weaknesses in Backend and Frontend Tasks was obvious at first glance and therefore was set as the sections
