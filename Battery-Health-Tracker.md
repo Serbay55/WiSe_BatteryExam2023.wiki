@@ -12,8 +12,8 @@ Batteries and work through its actual health state with Battery discharge cycles
 ## **Structure of Project**
 
 The entire Structure of our Project is being split in two:
-**The Backend: ** is a section which is being taken care of by Mehmet Serbay Yavuz (The Author of this Repository)
-**The Frontend: ** is a section which is being taken care of by Lev Likhanov
+**The Backend:** is a section which is being taken care of by Mehmet Serbay Yavuz (The Author of this Repository)
+**The Frontend:** is a section which is being taken care of by Lev Likhanov
 
 We both are Students of a Highschool which offers Bachelor of Science Degrees in Computer Applied Sciences.
 To accomplish this project we came together and built a group of two and therefore split our tasks into two sections.
