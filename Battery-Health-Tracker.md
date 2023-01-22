@@ -9,7 +9,7 @@ careful about the media consumption on their all so loved device.
 Therefore, we wanted to bring a way where the customer can work with estimations of already degraded
 Batteries and work through its actual health state with Battery discharge cycles. 
 
-## **Structure of Project**
+# **Structure of Project**
 
 The entire Structure of our Project is being split in two: \n
 **The Backend:** is a section which is being taken care of by Mehmet Serbay Yavuz (The Author of this Repository)
